@@ -1,0 +1,106 @@
+---
+title: "Assignment 5: Storefront Design and Customer Experience"
+author: "Yushan Huang"
+date: "2026-07-18"
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-title: "Contents"
+    smooth-scroll: true
+    theme: cosmo
+    code-fold: true
+editor: visual
+---
+
+# Introduction
+
+This report presents the design and customer experience improvements made to the **CPP Bronco Fresh Market** Shopify storefront. The goal of the redesign was to create a more polished, informative, and customer-friendly shopping experience. The improvements focused on the homepage, individual product pages, collection pages, navigation, product information, and the overall customer journey.
+
+# Homepage Improvement Evidence
+
+The homepage was redesigned to communicate the store's purpose immediately and guide customers toward product discovery. A large hero image introduces the store with the message **"Fresh from CPP Farm to Your Table"**, which clearly reflects the farm-to-customer brand identity. The **Shop all** call-to-action button gives customers a direct path to browse products.
+
+The navigation menu includes links to **Home, Products, Gift Baskets, Seasonal, About,** and **Contact**, making the major areas of the storefront easy to find. The homepage also includes a **Shop by collection** section so customers can quickly explore product categories instead of searching through the entire catalog.
+
+![Improved homepage showing the hero banner, navigation menu, call-to-action button, and collection links.](Homepage%20improvement%20evidence.png){fig-alt="CPP Bronco Fresh Market homepage with a farm produce hero image and a Shop by collection section" width="100%"}
+
+# Product Page Improvement Evidence
+
+## Product Page 1: Red Pomegranate
+
+The Red Pomegranate product page was improved by combining a large, high-quality product image with clear pricing, quantity controls, and visible purchasing buttons. The page includes both **Add to cart** and **Buy it now** options, helping customers choose how they want to continue with their purchase.
+
+The description explains the product's flavor, freshness, nutritional value, and possible uses. This additional information helps customers understand the product before making a decision and makes the page feel more complete and trustworthy.
+
+![Improved Red Pomegranate product page with product image, price, purchase buttons, and detailed description.](Product%20page%20improvement%20evidence1.png){fig-alt="Red Pomegranate Shopify product page with large product image, purchase controls, and descriptive text" width="100%"}
+
+## Product Page 2: Strawberry Basket
+
+The Strawberry Basket product page was also improved with a large product image, clear price, quantity selector, and prominent purchase buttons. The description highlights freshness, flavor, quality, and ways the strawberries can be used, such as for snacking, baking, smoothies, and desserts.
+
+This page gives customers enough information to understand what they are purchasing while maintaining a clean and easy-to-scan layout. The consistent structure between product pages also makes the storefront feel more professional.
+
+![Improved Strawberry Basket product page with clear purchase options and detailed product information.](Product%20page%20improvement%20evidence2.png){fig-alt="Strawberry Basket Shopify product page with large strawberry image, price, purchase controls, and product details" width="100%"}
+
+# Collection Page Improvement Evidence
+
+## Shop by Collection Section
+
+The **Shop by collection** section organizes products into meaningful categories, including **Fresh Produce, Pickles, Honey & Preserves,** and **Dairy & Beverages**. Large category images make the section visually engaging and help customers understand each collection before clicking.
+
+This organization reduces the amount of time customers need to spend searching for products and creates a more intuitive browsing experience.
+
+![Shop by collection section with visual category links.](Collection%20page%20improvement%20evidence1.png){fig-alt="Shop by collection page showing Fresh Produce, Pickles, Honey and Preserves, and Dairy and Beverages" width="100%"}
+
+## Fresh Produce Collection Page
+
+The **Fresh Produce** collection page presents products in a clear grid layout. Customers can view product images, names, and prices without opening each individual product page. The page also includes availability, price, sorting, and layout controls, which make browsing more convenient.
+
+The collection currently features Red Pomegranate, Artichoke, Fresh Avocado, Farm Fresh Orange Juice, and Fresh Purple Cauliflower. Consistent images and pricing information help customers compare products quickly.
+
+![Improved Fresh Produce collection page with organized product cards, prices, and browsing controls.](Collection%20page%20improvement%20evidence2.png){fig-alt="Fresh Produce collection page showing five farm products in a grid with names and prices" width="100%"}
+
+# Customer Experience Improvements
+
+## 1. Clearer Navigation
+
+I created a simple top navigation menu with links to the most important parts of the store, including Products, Gift Baskets, Seasonal items, About, and Contact. This helps customers move through the website without becoming confused or needing to return to the homepage repeatedly.
+
+## 2. Strong Homepage Call to Action
+
+The homepage now includes a large hero banner and a visible **Shop all** button. This clearly communicates what the store sells and gives first-time visitors an immediate next step.
+
+## 3. Better Product Descriptions
+
+I added detailed descriptions that explain product flavor, freshness, benefits, possible uses, and key features. These descriptions give customers more confidence because they can understand the product before adding it to their cart.
+
+## 4. Improved Product Images
+
+Large, high-quality images were used on both product and collection pages. The images make the products more appealing and allow customers to see the product clearly before purchasing.
+
+## 5. Organized Collections
+
+Products were grouped into clear collections such as Fresh Produce, Pickles, Honey & Preserves, and Dairy & Beverages. This makes the catalog easier to browse and supports faster product discovery.
+
+# Customer Journey Reflection
+
+A customer begins on the homepage, where the hero image and the message **"Fresh from CPP Farm to Your Table"** immediately communicate the store's purpose. The customer can select the **Shop all** button, use the navigation menu, or browse the **Shop by collection** section. After choosing a category such as Fresh Produce, the customer sees an organized collection page with product images, names, and prices. The customer can then select a product, review its larger image, price, description, and features, and choose either **Add to cart** or **Buy it now**. This journey moves logically from brand introduction to product discovery and then to a purchase decision.
+
+# CPP Farm Store Application Reflection
+
+CPP Farm Store should design its online storefront around clarity, freshness, and local identity. The homepage should quickly explain what the store offers and highlight seasonal or popular products. Product pages should use high-quality images, accurate prices, useful descriptions, and clear pickup or availability information. Collections should be organized around the way customers naturally shop, such as fresh produce, preserves, beverages, and gift baskets. The store should also maintain a simple navigation system and a mobile-friendly layout so customers can browse easily from any device. These improvements can help CPP Farm Store build trust, communicate its agricultural mission, and connect the online shopping experience with the physical farm store.
+
+# Conclusion
+
+The storefront improvements created a cleaner and more customer-friendly online shopping experience. The redesigned homepage introduces the brand clearly, the product pages provide useful information and strong purchase options, and the collection pages make products easier to discover. Together, these changes support customer confidence and make the CPP Bronco Fresh Market storefront feel more complete and professional.
+
+# Appendix
+
+## GitHub Repository
+
+[View the project repository on GitHub](PASTE-YOUR-GITHUB-REPOSITORY-URL-HERE)
+
+## GitHub Pages
+
+[View the published report on GitHub Pages](PASTE-YOUR-GITHUB-PAGES-URL-HERE)
